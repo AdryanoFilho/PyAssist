@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyAssist</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="{{ url_for('static', filename='images/python-navbar.png') }}" alt="Python Logo">
+    </div>
+
+    <ul class="menu-central">
+        <li><a href="/">Início</a></li>
+        <li><a href="/pyassist">PyAssist AI</a></li>
+        <li><a href="/glossario">Glossário</a></li>
+    </ul>
+
+    <a class="python-link" href="https://www.python.org" target="_blank">Python.org</a>
+</nav>
+
+<main>
+
+    <section class="hero-section">
+
+        <div class="hero-title">
+            <span class="hero-blue">Py</span><span class="hero-yellow">Assist</span>
+        </div>
+
+        <p class="hero-subtitle">
+            Uma plataforma simples e inteligente para aprender Python, consultar conceitos e tirar dúvidas com apoio de IA.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/pyassist" class="primary-button">Começar Agora</a>
+            <a href="/glossario" class="secondary-button">Ver Glossário</a>
+        </div>
+
+    </section>
+
+    <section class="python-section">
+
+        <div class="python-content">
+
+            <div class="python-text">
+                <span class="section-tag">Introdução</span>
+
+                <h1>O que é Python?</h1>
+
+                <p>
+                    Python é uma linguagem de programação de alto nível conhecida por sua simplicidade,
+                    legibilidade e versatilidade. Atualmente é uma das linguagens mais populares do mundo,
+                    sendo utilizada em desenvolvimento web, inteligência artificial, ciência de dados,
+                    automação de processos, análise de dados e desenvolvimento de sistemas.
+                </p>
+
+                <p>
+                    Sua sintaxe intuitiva facilita o aprendizado para iniciantes e permite que
+                    desenvolvedores criem aplicações complexas de forma organizada e eficiente.
+                </p>
+            </div>
+
+            <div class="python-image">
+                <img src="{{ url_for('static', filename='images/python-logo.png') }}" alt="Python">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="concepts-section">
+
+        <div class="section-header">
+            <span class="section-tag">Sintaxe</span>
+            <h2>Principais Conceitos</h2>
+            <p>
+                Conheça alguns fundamentos essenciais para começar a programar em Python.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Vetores e Matrizes</h3>
+
+                <p>
+                    Vetores e matrizes são estruturas utilizadas para armazenar e organizar conjuntos
+                    de dados. Em Python, listas podem representar vetores e listas dentro de listas
+                    podem representar matrizes.
+                </p>
+
+                <img src="{{ url_for('static', filename='images/vetores.png') }}" alt="Vetores e Matrizes">
+            </div>
+
+            <div class="card">
+                <h3>Estruturas de Repetição</h3>
+
+                <p>
+                    Estruturas de repetição permitem executar um bloco de código diversas vezes,
+                    tornando programas mais eficientes e reduzindo a repetição desnecessária de código.
+                </p>
+
+                <img src="{{ url_for('static', filename='images/repeticao.png') }}" alt="Estruturas de Repetição">
+            </div>
+
+            <div class="card">
+                <h3>Estruturas de Seleção</h3>
+
+                <p>
+                    Estruturas de seleção permitem que o programa tome decisões com base em condições,
+                    executando diferentes ações dependendo dos resultados obtidos.
+                </p>
+
+                <img src="{{ url_for('static', filename='images/selecao.png') }}" alt="Estruturas de Seleção">
+            </div>
+
+            <div class="card">
+                <h3>Tratamento de Exceções</h3>
+
+                <p>
+                    O tratamento de exceções é utilizado para identificar e tratar erros durante
+                    a execução do programa, evitando encerramentos inesperados da aplicação.
+                </p>
+
+                <img src="{{ url_for('static', filename='images/excecoes.png') }}" alt="Tratamento de Exceções">
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 PyAssist - Aprenda Python de forma simples e prática.</p>
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+[
+    {
+        "termo": "Flask",
+        "definicao": "Flask é um framework web leve e flexível para Python. Ele permite criar aplicações web de forma simples, rápida e organizada."
+    },
+    {
+        "termo": "CSV",
+        "definicao": "CSV é um formato de arquivo usado para armazenar dados em forma de tabela, onde os valores são separados por vírgulas ou outros delimitadores."
+    },
+    {
+        "termo": "Python",
+        "definicao": "Python é uma linguagem de programação de alto nível, conhecida por sua sintaxe simples, legibilidade e versatilidade."
+    },
+    {
+        "termo": "Match/Case",
+        "definicao": "Match/case é uma estrutura de seleção usada para comparar valores ou padrões, funcionando de forma parecida com o switch de outras linguagens."
+    }
+]

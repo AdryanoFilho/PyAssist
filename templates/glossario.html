@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossário - PyAssist</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="{{ url_for('static', filename='images/python-navbar.png') }}" alt="Python Logo">
+        </div>
+
+        <ul class="menu-central">
+            <li><a href="/">Início</a></li>
+            <li><a href="/pyassist">PyAssist AI</a></li>
+            <li><a href="/glossario">Glossário</a></li>
+        </ul>
+
+        <a class="python-link" href="https://www.python.org" target="_blank">Python.org</a>
+    </nav>
+
+    <main class="glossario-main">
+
+        <section class="glossario-section">
+
+            <div class="glossario-topo">
+                <h1 class="glossario-title">Glossário</h1>
+
+                <button class="btn-adicionar" onclick="abrirModal('modalAdicionar')">
+                    Adicionar Termo
+                </button>
+            </div>
+
+            <div class="tabela-glossario">
+
+                <div class="linha cabecalho">
+                    <span>#</span>
+                    <span>Termo</span>
+                    <span>Definição</span>
+                    <span>Ação</span>
+                </div>
+
+                {% for item in termos %}
+                <div class="linha">
+                    <span>{{ loop.index }}</span>
+
+                    <span class="termo-texto">{{ item.termo }}</span>
+
+                    <p class="definicao-texto">{{ item.definicao }}</p>
+
+                    <div class="acoes">
+                        <button class="editar" onclick="abrirModal('modalEditar{{ loop.index0 }}')">
+                            Editar
+                        </button>
+
+                        <a href="/apagar_termo/{{ loop.index0 }}" class="apagar">
+                            Apagar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="modal" id="modalEditar{{ loop.index0 }}">
+                    <div class="modal-conteudo">
+
+                        <button class="fechar-modal" onclick="fecharModal('modalEditar{{ loop.index0 }}')">
+                            ×
+                        </button>
+
+                        <h2>Editar Termo</h2>
+
+                        <form action="/editar_termo/{{ loop.index0 }}" method="POST">
+                            <label>Termo</label>
+                            <input type="text" name="termo" value="{{ item.termo }}" required>
+
+                            <label>Definição</label>
+                            <textarea name="definicao" required>{{ item.definicao }}</textarea>
+
+                            <button type="submit" class="btn-salvar">Salvar Alterações</button>
+                        </form>
+
+                    </div>
+                </div>
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="modal" id="modalAdicionar">
+        <div class="modal-conteudo">
+
+            <button class="fechar-modal" onclick="fecharModal('modalAdicionar')">
+            </button>
+
+            <h2>Adicionar Termo</h2>
+
+            <form action="/adicionar_termo" method="POST">
+                <label>Termo</label>
+                <input type="text" name="termo" placeholder="Digite o termo" required>
+
+                <label>Definição</label>
+                <textarea name="definicao" placeholder="Digite a definição" required></textarea>
+
+                <button type="submit" class="btn-salvar">Adicionar</button>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
