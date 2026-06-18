@@ -10,6 +10,15 @@ Assistente inteligente para aprendizado de Python utilizando Flask e Gemini AI.
 - Interface moderna
 - Integração com Gemini AI
 
+## Tecnologias
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- Gemini AI
+
 ## Screenshots
 
 ### Tela Inicial
@@ -20,12 +29,3 @@ Assistente inteligente para aprendizado de Python utilizando Flask e Gemini AI.
 
 ### Glossário
 ![Glossário](screenshots/glossario.png)
-
-## Tecnologias
-
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
-- Gemini AI
