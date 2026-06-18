@@ -13,10 +13,10 @@ Assistente inteligente para aprendizado de Python utilizando Flask e Gemini AI.
 ## Screenshots
 
 ### Tela Inicial
-![Tela Inicial](screenshots/tela-inicial.png)
+![Tela Inicial](screenshots/tela_inicial.png)
 
 ### Resposta da IA
-![Resposta da IA](screenshots/resposta-ia.png)
+![Resposta da IA](screenshots/resposta_ia.png)
 
 ### Glossário
 ![Glossário](screenshots/glossario.png)
